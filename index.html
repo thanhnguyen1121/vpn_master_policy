@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#16866d" />
+  <title>VPN Master — Privacy Policy | Chính sách quyền riêng tư</title>
+  <style>
+    :root {
+      --bg: #f4f8f6;
+      --surface: #ffffff;
+      --ink: #183b36;
+      --muted: #5c746b;
+      --secondary: #71877e;
+      --green: #16866d;
+      --green-dark: #0f6350;
+      --mint: #d6f0e5;
+      --soft-mint: #e8f6ef;
+      --line: #e3ece8;
+      --shadow: 0 14px 40px rgba(24, 59, 54, 0.07);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b110f;
+        --surface: #141d1a;
+        --ink: #eff7f4;
+        --muted: #b0c4bc;
+        --secondary: #8ea59c;
+        --green: #48c995;
+        --green-dark: #65d3a8;
+        --mint: #193b30;
+        --soft-mint: #132921;
+        --line: #23332e;
+        --shadow: 0 14px 40px rgba(0, 0, 0, 0.38);
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Apple SD Gothic Neo", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.3px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      background: linear-gradient(145deg, #27b38b, #16866d);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(22, 134, 109, 0.28);
+      flex-shrink: 0;
+    }
+    .brand-badge svg {
+      width: 20px;
+      height: 20px;
+    }
+    .lang-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lang-btn {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-btn:hover {
+      border-color: var(--green);
+      color: var(--ink);
+    }
+    .lang-btn.active {
+      background: var(--green);
+      border-color: var(--green);
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .lang-btn.active {
+        color: #031c13;
+      }
+    }
+    main {
+      max-width: 920px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px 28px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--soft-mint);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.2;
+      letter-spacing: -0.6px;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+    }
+    .meta-item small {
+      display: block;
+      color: var(--secondary);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 2px;
+    }
+    .meta-item strong, .meta-item a {
+      color: var(--ink);
+      font-weight: 600;
+      word-break: break-word;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      letter-spacing: -0.2px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-num {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--soft-mint);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    li strong {
+      color: var(--ink);
+    }
+    a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0 4px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+    th, td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      background: var(--soft-mint);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    td {
+      color: var(--muted);
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .callout {
+      background: var(--soft-mint);
+      border-left: 4px solid var(--green);
+      padding: 13px 16px;
+      border-radius: 10px;
+      margin-top: 12px;
+      color: var(--ink);
+      font-size: 14px;
+    }
+    .lang-section {
+      display: none;
+    }
+    .lang-section.active {
+      display: block;
+    }
+    footer {
+      text-align: center;
+      color: var(--secondary);
+      font-size: 13px;
+      margin-top: 28px;
+      padding-top: 16px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: var(--soft-mint);
+      color: var(--ink);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    @media (max-width: 600px) {
+      .hero, .card {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 7 50 15v13c0 12.8-7.8 21.6-18 28.4C21.8 49.6 14 40.8 14 28V15L32 7Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
+            <path d="m23 31 6 6 13-14" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>VPN Master</span>
+      </a>
+      <nav class="lang-switcher" aria-label="Language selector">
+        <button type="button" class="lang-btn active" data-lang="vi">Tiếng Việt</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+        <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+        <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== TIẾNG VIỆT (VI) ==================== -->
+    <article class="lang-section active" id="lang-vi" lang="vi">
+      <section class="hero">
+        <span class="eyebrow">● Bảo mật &amp; Minh bạch</span>
+        <h1>Chính sách quyền riêng tư — VPN Master</h1>
+        <p>Chính sách quyền riêng tư này giải thích cách ứng dụng <strong>VPN Master</strong> (mã gói: <code>com.tz.monster.vpn.master</code>), được phát triển và phát hành bởi <strong>Thanh Nguyen</strong>, xử lý dữ liệu, quyền thiết bị và các dịch vụ bên thứ ba khi bạn tải xuống và sử dụng ứng dụng trên Huawei AppGallery hoặc thiết bị Android.</p>
+        <div class="meta-grid">
+          <div class="meta-item"><small>Ứng dụng</small><strong>VPN Master</strong></div>
+          <div class="meta-item"><small>Nhà phát triển</small><strong>Thanh Nguyen</strong></div>
+          <div class="meta-item"><small>Email hỗ trợ</small><a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></div>
+          <div class="meta-item"><small>Cập nhật lần cuối</small><strong>12/12/2026</strong></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">1</span>Nguyên tắc cốt lõi &amp; Không yêu cầu tài khoản</h2>
+        <p>VPN Master được thiết kế theo nguyên tắc tối thiểu hóa dữ liệu:</p>
+        <ul>
+          <li><strong>Không đăng ký tài khoản:</strong> Bạn không cần tạo tài khoản, không cần cung cấp họ tên, số điện thoại hay địa chỉ email để sử dụng ứng dụng.</li>
+          <li><strong>Không có máy chủ lưu nhật ký duyệt web của nhà phát triển:</strong> Nhà phát triển <strong>Thanh Nguyen</strong> không vận hành máy chủ riêng để thu thập, lưu trữ hay bán lịch sử duyệt web, truy vấn DNS hoặc nội dung lưu lượng mạng của bạn.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">2</span>Dữ liệu lưu cục bộ trên thiết bị</h2>
+        <p>Ứng dụng chỉ lưu các tùy chọn cá nhân của bạn ngay trên bộ nhớ trong của thiết bị thông qua <code>SharedPreferences</code> (với cấu hình <code>android:allowBackup="false"</code> để không tự động sao lưu lên đám mây):</p>
+        <ul>
+          <li><strong>Tùy chọn ứng dụng:</strong> Máy chủ đã chọn gần nhất, danh sách máy chủ yêu thích, giao diện (Sáng / Tối / Theo thiết bị), ngôn ngữ hiển thị (Tiếng Việt, English, 日本語, 한국어) và trạng thái bật/tắt quảng cáo.</li>
+          <li><strong>Lịch sử đo tốc độ gần nhất:</strong> Kết quả Ping, tốc độ Download/Upload và chuỗi mẫu biểu đồ của lần đo gần nhất để hiển thị trong tab <em>Speed Test</em>.</li>
+          <li><strong>Độ tin cậy kết nối cục bộ:</strong> Tối đa 256 kết quả trạng thái bắt tay OpenVPN gần đây trên thiết bị nhằm ưu tiên gợi ý các máy chủ hoạt động ổn định. Nhật ký bước bắt tay OpenVPN chỉ giữ trong bộ nhớ tạm của phiên hiện tại để bạn tự chẩn đoán lỗi.</li>
+        </ul>
+        <div class="callout">Bạn có thể xóa toàn bộ dữ liệu cục bộ này bất cứ lúc nào bằng cách vào <strong>Cài đặt hệ thống → Ứng dụng → VPN Master → Lưu trữ → Xóa dữ liệu</strong> hoặc gỡ cài đặt ứng dụng.</div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">3</span>Quyền truy cập thiết bị mà ứng dụng sử dụng</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Quyền</th>
+                <th>Mục đích sử dụng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.INTERNET</code></td>
+                <td>Tải danh sách máy chủ VPN, thiết lập đường hầm mã hóa OpenVPN, thực hiện kiểm tra tốc độ mạng và tải cấu hình/nội dung quảng cáo.</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+                <td>Kiểm tra trạng thái kết nối mạng hiện tại (Wi-Fi, Dữ liệu di động, VPN hoặc Ngoại tuyến) để cập nhật giao diện và tránh lỗi khi chuyển mạng.</td>
+              </tr>
+              <tr>
+                <td><strong>Dịch vụ VPN của Android</strong> (<code>android.net.VpnService</code>)</td>
+                <td>Hệ điều hành Android sẽ hiển thị hộp thoại xin phép bạn ở lần kết nối đầu tiên để tạo giao diện đường hầm mạng ảo cục bộ cho OpenVPN.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>VPN Master <strong>không</strong> yêu cầu quyền truy cập danh bạ, vị trí GPS chính xác, camera, micro, bộ nhớ ảnh/tệp cá nhân hay danh sách toàn bộ ứng dụng đã cài đặt (<code>QUERY_ALL_PACKAGES</code> và <code>REQUEST_INSTALL_PACKAGES</code> đã được loại bỏ khỏi ứng dụng).</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">4</span>Kết nối VPN &amp; Nhà cung cấp máy chủ bên thứ ba</h2>
+        <p>VPN Master tích hợp trình khách mã nguồn mở <code>ics-openvpn</code> để kết nối tới các máy chủ OpenVPN công khai từ hai danh mục độc lập mà bạn chủ động lựa chọn:</p>
+        <ul>
+          <li><strong>VPN Gate (Academic Experiment Service — Đại học Tsukuba):</strong> Tải danh mục máy chủ tình nguyện công khai từ <code>vpngate.net</code>. Khi kết nối, lưu lượng mạng đi qua máy chủ tình nguyện bạn đã chọn và tuân theo chính sách chống lạm dụng/nhật ký kết nối của dự án VPN Gate (<a href="https://www.vpngate.net/en/about_abuse.aspx" target="_blank" rel="noopener">Chính sách VPN Gate</a>).</li>
+          <li><strong>VPNBook:</strong> Đồng bộ trạng thái máy chủ, cấu hình OpenVPN TCP 443 và thông tin xác thực công khai từ <code>vpnbook.com</code>. Khi kết nối, lưu lượng đi qua máy chủ VPNBook theo chính sách của họ (<a href="https://www.vpnbook.com/privacy" target="_blank" rel="noopener">Chính sách VPNBook</a>).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">5</span>Kiểm tra tốc độ mạng (Speed Test) &amp; Tra cứu mạng</h2>
+        <ul>
+          <li><strong>Cloudflare Speed Test (<code>speed.cloudflare.com</code>):</strong> Khi bạn nhấn <em>Bắt đầu đo</em> trong tab Speed Test, ứng dụng gửi/nhận dữ liệu thử nghiệm qua HTTPS tới máy chủ đo của Cloudflare để tính độ trễ (Ping), tốc độ tải xuống và tải lên.</li>
+          <li><strong>IPQuery (<code>api.ipquery.io</code>):</strong> Khi mở hoặc chuyển mạng ở màn hình Speed Test (ngoài đường hầm VPN), ứng dụng thực hiện truy vấn HTTPS để hiển thị tên nhà mạng (ISP) và địa chỉ IP công cộng hiện tại ngay trên màn hình của bạn. Thông tin này không được gửi về bất kỳ máy chủ nào của nhà phát triển.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">6</span>Quảng cáo &amp; SDK Huawei Petal Ads</h2>
+        <p>Để duy trì ứng dụng miễn phí, VPN Master đọc tệp cấu hình vị trí quảng cáo dạng JSON chỉ đọc từ <code>gist.githubusercontent.com</code> và tích hợp <strong>Huawei Petal Ads SDK</strong> (<code>com.huawei.hms:ads-prime</code> &amp; <code>com.huawei.hms:ads-consent</code>) do <strong>Huawei Software Technologies Co., Ltd.</strong> cung cấp.</p>
+        <ul>
+          <li><strong>Dữ liệu SDK có thể xử lý:</strong> Mã định danh quảng cáo (OAID) hoặc mã định danh thiết bị, thông tin thiết bị và ứng dụng, thông tin mạng (địa chỉ IP, trạng thái WLAN), dữ liệu cảm biến cơ bản và tương tác với quảng cáo (hiển thị, nhấp, đóng) nhằm phân phối, đo lường hiệu quả và chống gian lận quảng cáo. SDK có thể mở Huawei AppGallery hoặc HMS Core khi bạn tương tác với quảng cáo.</li>
+          <li><strong>Tuyên bố quyền riêng tư của Huawei:</strong> Xem chi tiết tại <a href="https://developer.huawei.com/consumer/en/doc/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582/" target="_blank" rel="noopener">Tuyên bố quyền riêng tư SDK Petal Ads</a>.</li>
+          <li><strong>Quyền kiểm soát của bạn ngay trong ứng dụng:</strong> Bạn có thể vào <strong>Cài đặt → Quyền riêng tư</strong> trong VPN Master bất kỳ lúc nào để mở <strong>Tùy chọn cá nhân hóa</strong> (cấp/rút lại sự đồng ý quảng cáo cá nhân hóa) hoặc nhấn <strong>Tắt quảng cáo</strong> để vô hiệu hóa hoàn toàn việc tải quảng cáo trên thiết bị. Bạn cũng có thể đặt lại hoặc tắt OAID trong cài đặt hệ thống của thiết bị Huawei/Android.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">7</span>Bảo mật dữ liệu &amp; Thời gian lưu trữ</h2>
+        <p>Mọi yêu cầu tải danh mục, cấu hình và đo tốc độ đều sử dụng giao thức mã hóa HTTPS/TLS. Phiên kết nối VPN được mã hóa bằng giao thức OpenVPN. Dữ liệu cài đặt chỉ tồn tại cục bộ trên thiết bị của bạn cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ cài đặt. Dữ liệu do các bên thứ ba (như Huawei Petal Ads hoặc nhà cung cấp máy chủ VPN) xử lý sẽ tuân theo thời hạn lưu trữ trong chính sách quyền riêng tư tương ứng của họ.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">8</span>Quyền riêng tư của trẻ em &amp; Quyền của người dùng</h2>
+        <p>VPN Master không hướng tới trẻ em dưới 13 tuổi (hoặc độ tuổi tối thiểu theo luật pháp tại quốc gia bạn sinh sống) và chúng tôi không cố ý thu thập dữ liệu cá nhân từ trẻ em.</p>
+        <p>Tùy theo quy định pháp luật hiện hành (bao gồm Nghị định 13/2023/NĐ-CP tại Việt Nam, GDPR, CCPA, APPI, PIPA), bạn có quyền được biết, rút lại sự đồng ý cá nhân hóa quảng cáo, tắt quảng cáo, xóa dữ liệu cục bộ trên thiết bị và gửi yêu cầu giải đáp về quyền riêng tư cho nhà phát triển.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">9</span>Thay đổi chính sách &amp; Thông tin liên hệ</h2>
+        <p>Chúng tôi có thể cập nhật Chính sách quyền riêng tư này khi bổ sung tính năng mới hoặc theo yêu cầu pháp lý. Phiên bản mới nhất sẽ luôn được đăng tải tại đường dẫn này kèm ngày cập nhật.</p>
+        <p>Nếu bạn có bất kỳ câu hỏi, góp ý hoặc yêu cầu nào liên quan đến quyền riêng tư, vui lòng liên hệ:</p>
+        <ul>
+          <li><strong>Nhà phát triển:</strong> Thanh Nguyen</li>
+          <li><strong>Email:</strong> <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- ==================== ENGLISH (EN) ==================== -->
+    <article class="lang-section" id="lang-en" lang="en">
+      <section class="hero">
+        <span class="eyebrow">● Privacy &amp; Transparency</span>
+        <h1>Privacy Policy — VPN Master</h1>
+        <p>This Privacy Policy explains how <strong>VPN Master</strong> (package name: <code>com.tz.monster.vpn.master</code>), developed and published by <strong>Thanh Nguyen</strong>, handles information, device permissions, and third-party services when you download and use the application from Huawei AppGallery or on Android devices.</p>
+        <div class="meta-grid">
+          <div class="meta-item"><small>Application</small><strong>VPN Master</strong></div>
+          <div class="meta-item"><small>Developer</small><strong>Thanh Nguyen</strong></div>
+          <div class="meta-item"><small>Contact Email</small><a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></div>
+          <div class="meta-item"><small>Last Updated</small><strong>December 12, 2026</strong></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">1</span>Core Principles &amp; No Account Required</h2>
+        <p>VPN Master is built around strict data minimization:</p>
+        <ul>
+          <li><strong>No Registration or Login:</strong> You do not need to create an account or provide your name, phone number, or email address to use VPN Master.</li>
+          <li><strong>No Developer Browsing Logs:</strong> The developer (<strong>Thanh Nguyen</strong>) does not operate backend servers that collect, store, monitor, or sell your browsing history, DNS queries, or tunneled traffic content.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">2</span>Information Stored Locally on Your Device</h2>
+        <p>VPN Master stores your preferences solely on your device using Android <code>SharedPreferences</code> (configured with <code>android:allowBackup="false"</code> so local app data is not automatically uploaded to cloud backups):</p>
+        <ul>
+          <li><strong>App Preferences:</strong> Your last selected VPN server, favorite servers, appearance theme (Light / Dark / System default), display language (Vietnamese, English, Japanese, Korean), and your in-app advertising toggle.</li>
+          <li><strong>Latest Speed Test Result:</strong> Ping latency, download/upload Mbps, and chart samples from your most recent speed test so they can be displayed in the <em>Speed Test</em> tab.</li>
+          <li><strong>Local Connection Reliability:</strong> Up to 256 recent OpenVPN connection attempt outcomes stored locally on the device to rank reliable servers first. Detailed OpenVPN handshake step logs exist only in volatile memory during the current app session for troubleshooting.</li>
+        </ul>
+        <div class="callout">You can permanently erase all locally stored data at any time via <strong>System Settings → Apps → VPN Master → Storage → Clear Data</strong>, or by uninstalling the app.</div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">3</span>Device Permissions We Use</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.INTERNET</code></td>
+                <td>Fetch public VPN server directories, establish encrypted OpenVPN tunnels, run network speed tests, and load remote ad configuration/ads.</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+                <td>Detect network connectivity and transport type (Wi-Fi, Mobile Data, VPN, or Offline) to update connection status accurately.</td>
+              </tr>
+              <tr>
+                <td><strong>Android VPN Service</strong> (<code>android.net.VpnService</code>)</td>
+                <td>Requested by the Android OS on your first connection attempt so the integrated OpenVPN client can create a secure virtual network tunnel interface on your device.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>VPN Master does <strong>not</strong> request access to your contacts, precise GPS location, camera, microphone, media files, or installed package list (<code>QUERY_ALL_PACKAGES</code> and <code>REQUEST_INSTALL_PACKAGES</code> are explicitly removed).</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">4</span>VPN Connections &amp; Third-Party Server Providers</h2>
+        <p>VPN Master uses the open-source <code>ics-openvpn</code> engine to establish encrypted OpenVPN tunnels to public servers from two independent directories that you choose:</p>
+        <ul>
+          <li><strong>VPN Gate (Academic Experiment Service — University of Tsukuba):</strong> Fetches public volunteer OpenVPN server listings from <code>vpngate.net</code>. When connected to a VPN Gate server, your traffic routes through that volunteer server under VPN Gate's anti-abuse and logging policies (<a href="https://www.vpngate.net/en/about_abuse.aspx" target="_blank" rel="noopener">VPN Gate Policy</a>).</li>
+          <li><strong>VPNBook:</strong> Synchronizes server availability, TCP 443 OpenVPN configuration profiles, and public credentials from <code>vpnbook.com</code>. When connected to a VPNBook server, your traffic is governed by VPNBook's privacy policy (<a href="https://www.vpnbook.com/privacy" target="_blank" rel="noopener">VPNBook Privacy Policy</a>).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">5</span>Speed Test &amp; Network Diagnostics</h2>
+        <ul>
+          <li><strong>Cloudflare Speed Test (<code>speed.cloudflare.com</code>):</strong> Only when you tap <em>Start test</em> in the Speed Test tab, the app exchanges HTTPS measurement payloads with Cloudflare test endpoints to measure Ping, Download speed, and Upload speed.</li>
+          <li><strong>IPQuery (<code>api.ipquery.io</code>):</strong> On the Speed Test screen (when not routing through VPN), the app makes an HTTPS request to display your active network provider (ISP) and public IP address on your screen. This data is never transmitted to or stored by the developer.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">6</span>Advertising &amp; Huawei Petal Ads SDK</h2>
+        <p>To keep VPN Master free to use, the app fetches a read-only JSON ad placement configuration from <code>gist.githubusercontent.com</code> and integrates the <strong>Huawei Petal Ads SDK</strong> (<code>com.huawei.hms:ads-prime</code> &amp; <code>com.huawei.hms:ads-consent</code>) provided by <strong>Huawei Software Technologies Co., Ltd.</strong></p>
+        <ul>
+          <li><strong>Data Processed by the SDK:</strong> Advertising identifiers (such as OAID) or device identifiers, device and app parameters, network information (including IP address and WLAN status), basic sensor data, and ad interaction events (impressions, clicks, dismissals) for ad delivery, measurement, and anti-fraud protection. Interacting with ads may open Huawei AppGallery or HMS Core.</li>
+          <li><strong>Huawei Privacy Statement:</strong> Please review the official <a href="https://developer.huawei.com/consumer/en/doc/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582/" target="_blank" rel="noopener">Petal Ads SDK Privacy Statement</a>.</li>
+          <li><strong>Your In-App Privacy Controls:</strong> At any time, open <strong>Settings → Privacy</strong> inside VPN Master to adjust <strong>Personalization choices</strong> (grant or withdraw consent for personalized ads) or tap <strong>Turn off ads</strong> to disable ad requests entirely in the app. You may also reset or disable OAID tracking in your device's system privacy settings.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">7</span>Data Security &amp; Retention</h2>
+        <p>All directory fetches, remote configuration requests, and speed tests communicate over encrypted HTTPS/TLS connections, and VPN sessions use OpenVPN encryption. Local settings remain exclusively on your device until you clear app storage or uninstall VPN Master. Any data processed by third-party services (such as Huawei Petal Ads or your chosen VPN provider) is retained according to their respective privacy policies.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">8</span>Children's Privacy &amp; Your Privacy Rights</h2>
+        <p>VPN Master is not directed to children under the age of 13 (or the minimum legal age in your jurisdiction), and we do not knowingly collect personal information from children.</p>
+        <p>Depending on your jurisdiction (including GDPR/EEA, CCPA/CPRA, APPI, PIPA, and Vietnam Decree 13/2023/ND-CP), you have the right to be informed, withdraw ad personalization consent, opt out of in-app ads, delete local app data, and contact the developer regarding any privacy questions.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">9</span>Changes to This Policy &amp; Contact Us</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app improvements or regulatory requirements. The updated version will always be published at this URL with a revised "Last Updated" date.</p>
+        <p>If you have any questions, concerns, or privacy requests, please contact:</p>
+        <ul>
+          <li><strong>Developer:</strong> Thanh Nguyen</li>
+          <li><strong>Email:</strong> <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- ==================== 日本語 (JA) ==================== -->
+    <article class="lang-section" id="lang-ja" lang="ja">
+      <section class="hero">
+        <span class="eyebrow">● プライバシーと透明性</span>
+        <h1>プライバシーポリシー — VPN Master</h1>
+        <p>本プライバシーポリシーは、<strong>Thanh Nguyen</strong> が開発・提供するアプリ <strong>VPN Master</strong>（パッケージ名：<code>com.tz.monster.vpn.master</code>）を Huawei AppGallery または Android 端末でご利用いただく際の、データの取り扱い、端末権限、および第三者サービスについて説明するものです。</p>
+        <div class="meta-grid">
+          <div class="meta-item"><small>アプリ名</small><strong>VPN Master</strong></div>
+          <div class="meta-item"><small>開発者</small><strong>Thanh Nguyen</strong></div>
+          <div class="meta-item"><small>お問い合わせメール</small><a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></div>
+          <div class="meta-item"><small>最終更新日</small><strong>2026年12月12日</strong></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">1</span>基本方針・アカウント登録不要</h2>
+        <p>VPN Master はデータ最小化の原則に基づいて設計されています。</p>
+        <ul>
+          <li><strong>アカウント登録不要：</strong> ご利用にあたり、アカウント作成や氏名・電話番号・メールアドレスの登録は必要ありません。</li>
+          <li><strong>開発者による通信履歴の収集なし：</strong> 開発者（<strong>Thanh Nguyen</strong>）は、お客様の閲覧履歴、DNS クエリ、または通信内容を収集・保存・販売する独自サーバーを運用していません。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">2</span>端末内にローカル保存される情報</h2>
+        <p>本アプリは、お客様の設定情報を端末内の <code>SharedPreferences</code> にのみ保存します（<code>android:allowBackup="false"</code> によりクラウドへの自動バックアップは無効化されています）。</p>
+        <ul>
+          <li><strong>アプリ設定：</strong> 最後に選択したサーバー、お気に入りサーバー、外観モード（ライト／ダーク／システム設定）、表示言語（ベトナム語、英語、日本語、韓国語）、および広告の表示オン／オフ設定。</li>
+          <li><strong>最新の速度テスト結果：</strong> 「速度テスト」タブに表示するための直近の Ping、ダウンロード／アップロード速度（Mbps）、およびグラフ用サンプル値。</li>
+          <li><strong>ローカル接続履歴：</strong> 安定したサーバーを優先表示するため、直近最大 256 件の OpenVPN 接続結果（成功／失敗）のみを端末内に記録します。OpenVPN ハンドシェイクログは現在のセッション中のみメモリ上に保持されます。</li>
+        </ul>
+        <div class="callout">端末の <strong>「設定」→「アプリ」→「VPN Master」→「ストレージ」→「データを消去」</strong> を実行するか、アプリをアンインストールすることで、これらのローカルデータをいつでも完全に削除できます。</div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">3</span>使用する端末の権限</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>権限</th>
+                <th>利用目的</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.INTERNET</code></td>
+                <td>公開 VPN サーバー一覧の取得、暗号化された OpenVPN トンネルの確立、通信速度テストの実行、および広告設定・広告の読み込みに使用します。</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+                <td>現在のネットワーク接続状態（Wi-Fi、モバイルデータ、VPN、オフライン）を検知し、画面表示や接続処理を適切に更新するために使用します。</td>
+              </tr>
+              <tr>
+                <td><strong>Android VPN サービス</strong> (<code>android.net.VpnService</code>)</td>
+                <td>初回接続時に Android システムが許可ダイアログを表示し、端末上に OpenVPN 用の仮想ネットワークインターフェースを作成するために使用します。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>本アプリは、連絡先、正確な GPS 位置情報、カメラ、マイク、写真・ファイル、またはインストール済みアプリ一覧（<code>QUERY_ALL_PACKAGES</code> および <code>REQUEST_INSTALL_PACKAGES</code> は削除済み）へのアクセスを要求しません。</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">4</span>VPN 接続と第三者サーバープロバイダー</h2>
+        <p>VPN Master はオープンソースの <code>ics-openvpn</code> クライアントを使用し、お客様が選択した以下 2 つの公開ディレクトリから OpenVPN サーバーへ接続します。</p>
+        <ul>
+          <li><strong>VPN Gate（筑波大学 学術実験サービス）：</strong> <code>vpngate.net</code> から公開ボランティアサーバー一覧を取得します。接続中の通信は選択したサーバーを経由し、VPN Gate の不正利用防止・ログポリシーが適用されます（<a href="https://www.vpngate.net/ja/about_abuse.aspx" target="_blank" rel="noopener">VPN Gate ポリシー</a>）。</li>
+          <li><strong>VPNBook：</strong> <code>vpnbook.com</code> からサーバーステータス、TCP 443 OpenVPN 設定プロファイル、公開認証情報を取得します。接続中の通信には VPNBook のプライバシーポリシーが適用されます（<a href="https://www.vpnbook.com/privacy" target="_blank" rel="noopener">VPNBook プライバシーポリシー</a>）。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">5</span>速度テストとネットワーク診断</h2>
+        <ul>
+          <li><strong>Cloudflare Speed Test（<code>speed.cloudflare.com</code>）：</strong> 「速度テスト」タブで「測定を開始」をタップしたときにのみ、Cloudflare の測定サーバーと HTTPS 通信を行い、Ping・ダウンロード速度・アップロード速度を測定します。</li>
+          <li><strong>IPQuery（<code>api.ipquery.io</code>）：</strong> 速度テスト画面（VPN 未接続時）において、現在ご利用中のプロバイダー名（ISP）とパブリック IP アドレスを画面に表示するため HTTPS で照会を行います。この情報が開発者のサーバーに送信・保存されることはありません。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">6</span>広告配信と Huawei Petal Ads SDK</h2>
+        <p>アプリを無料で提供するため、VPN Master は <code>gist.githubusercontent.com</code> から読み取り専用の広告枠設定 JSON を取得し、<strong>Huawei Software Technologies Co., Ltd.</strong> が提供する <strong>Huawei Petal Ads SDK</strong>（<code>com.huawei.hms:ads-prime</code> および <code>com.huawei.hms:ads-consent</code>）を利用しています。</p>
+        <ul>
+          <li><strong>SDK が処理する可能性のあるデータ：</strong> 広告の配信、効果測定、および不正防止のため、広告識別子（OAID 等）または端末識別子、端末・アプリ情報、ネットワーク情報（IP アドレス、WLAN 状態など）、センサーデータ、および広告の操作情報（表示、クリック、閉じる操作）が処理される場合があります。また、SDK が AppGallery または HMS Core を開く場合があります。</li>
+          <li><strong>Huawei プライバシー声明：</strong> 詳細は <a href="https://developer.huawei.com/consumer/en/doc/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582/" target="_blank" rel="noopener">Petal Ads SDK プライバシー声明</a> をご参照ください。</li>
+          <li><strong>アプリ内での管理・オプトアウト方法：</strong> アプリ内の <strong>「設定」→「プライバシー」</strong> から、いつでも <strong>「パーソナライズの設定」</strong> を変更したり、<strong>「広告をオフにする」</strong> をタップして広告の読み込みを完全に停止したりできます。また、端末のシステム設定から OAID のリセットや制限も可能です。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">7</span>データの安全性と保存期間</h2>
+        <p>サーバー一覧の取得、設定の読み込み、および速度テストはすべて HTTPS/TLS により暗号化され、VPN 通信は OpenVPN プロトコルで暗号化されます。ローカル設定データは、お客様がアプリデータを消去するかアンインストールするまで端末内にのみ保持されます。第三者サービス（Huawei Petal Ads や選択した VPN プロバイダー）が処理するデータの保存期間は、各社のプライバシーポリシーに従います。</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">8</span>お子様のプライバシーとお客様の権利</h2>
+        <p>本アプリは 13 歳未満（またはお住まいの地域の法令で定められた最低年齢未満）のお子様を対象としておらず、意図的にお子様の個人情報を収集することはありません。</p>
+        <p>日本の個人情報保護法（APPI）、GDPR、CCPA などの適用法令に基づき、お客様は情報の取り扱いについて知る権利、パーソナライズ広告への同意を撤回する権利、アプリ内広告をオフにする権利、端末内データを削除する権利を有します。</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">9</span>ポリシーの変更とお問い合わせ</h2>
+        <p>機能追加や法令の改正に伴い、本プライバシーポリシーを更新する場合があります。最新版は常に本ページに掲載され、最終更新日が更新されます。</p>
+        <p>プライバシーに関するご質問やご要望がございましたら、以下までご連絡ください。</p>
+        <ul>
+          <li><strong>開発者：</strong> Thanh Nguyen</li>
+          <li><strong>メール：</strong> <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- ==================== 한국어 (KO) ==================== -->
+    <article class="lang-section" id="lang-ko" lang="ko">
+      <section class="hero">
+        <span class="eyebrow">● 개인정보 보호 및 투명성</span>
+        <h1>개인정보 처리방침 — VPN Master</h1>
+        <p>본 개인정보 처리방침은 <strong>Thanh Nguyen</strong>이(가) 개발 및 배포하는 <strong>VPN Master</strong> 애플리케이션(패키지명: <code>com.tz.monster.vpn.master</code>)을 Huawei AppGallery 또는 Android 기기에서 다운로드하여 사용할 때 데이터, 기기 권한 및 제3자 서비스가 처리되는 방식을 설명합니다.</p>
+        <div class="meta-grid">
+          <div class="meta-item"><small>애플리케이션</small><strong>VPN Master</strong></div>
+          <div class="meta-item"><small>개발자</small><strong>Thanh Nguyen</strong></div>
+          <div class="meta-item"><small>문의 이메일</small><a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></div>
+          <div class="meta-item"><small>최종 업데이트</small><strong>2026년 12월 12일</strong></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">1</span>핵심 원칙 및 회원가입 불필요</h2>
+        <p>VPN Master는 개인정보 최소 수집 원칙에 따라 설계되었습니다.</p>
+        <ul>
+          <li><strong>계정 등록 불필요:</strong> 앱을 사용하기 위해 계정을 생성하거나 이름, 전화번호, 이메일 주소 등의 개인정보를 입력할 필요가 없습니다.</li>
+          <li><strong>개발자 서버의 브라우징 로그 미보관:</strong> 개발자(<strong>Thanh Nguyen</strong>)는 사용자의 웹 브라우징 기록, DNS 쿼리 또는 네트워크 트래픽 내용을 수집, 저장, 감시하거나 판매하는 별도의 백엔드 서버를 운영하지 않습니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">2</span>기기에 로컬로 저장되는 정보</h2>
+        <p>앱은 사용자의 환경설정을 기기 내부의 <code>SharedPreferences</code>에만 저장합니다(<code>android:allowBackup="false"</code> 설정으로 클라우드 자동 백업이 비활성화되어 있습니다).</p>
+        <ul>
+          <li><strong>앱 환경설정:</strong> 마지막으로 선택한 VPN 서버, 즐겨찾기 서버 목록, 화면 모드(라이트 / 다크 / 시스템 기본값), 표시 언어(베트남어, 영어, 일본어, 한국어) 및 광고 표시 켜기/끄기 설정.</li>
+          <li><strong>최근 속도 테스트 결과:</strong> <em>속도 테스트</em> 탭에 표시하기 위한 최근 Ping 지연 시간, 다운로드/업로드 속도(Mbps) 및 그래프 샘플 데이터.</li>
+          <li><strong>로컬 연결 안정성 기록:</strong> 연결이 안정적인 서버를 우선 정렬하기 위해 최근 최대 256개의 OpenVPN 연결 시도 결과만 기기에 로컬로 기록합니다. 상세 OpenVPN 핸드셰이크 로그는 오류 진단용으로 현재 세션의 메모리에만 일시 유지됩니다.</li>
+        </ul>
+        <div class="callout">기기의 <strong>시스템 설정 → 앱 → VPN Master → 저장공간 → 데이터 삭제</strong>를 실행하거나 앱을 삭제하면 언제든지 모든 로컬 데이터를 완전히 삭제할 수 있습니다.</div>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">3</span>앱에서 사용하는 기기 권한</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>권한</th>
+                <th>사용 목적</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.INTERNET</code></td>
+                <td>공개 VPN 서버 목록 불러오기, 암호화된 OpenVPN 터널 연결, 네트워크 속도 테스트 수행 및 원격 광고 설정/광고 로드에 사용됩니다.</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+                <td>현재 네트워크 연결 상태(Wi-Fi, 모바일 데이터, VPN 또는 오프라인)를 감지하여 연결 상태를 정확히 표시하기 위해 사용됩니다.</td>
+              </tr>
+              <tr>
+                <td><strong>Android VPN 서비스</strong> (<code>android.net.VpnService</code>)</td>
+                <td>최초 연결 시 Android 운영체제가 사용자에게 VPN 연결 권한 허용 창을 표시하며, 기기에 암호화된 OpenVPN 가상 네트워크 인터페이스를 생성하는 데 사용됩니다.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>VPN Master는 연락처, 정밀 GPS 위치, 카메라, 마이크, 사진/파일 저장소 또는 설치된 전체 앱 목록(<code>QUERY_ALL_PACKAGES</code> 및 <code>REQUEST_INSTALL_PACKAGES</code> 권한 제거됨)에 접근하지 않습니다.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">4</span>VPN 연결 및 제3자 서버 제공업체</h2>
+        <p>VPN Master는 오픈소스 <code>ics-openvpn</code> 클라이언트를 사용하여 사용자가 직접 선택한 두 개의 독립적인 공개 디렉터리의 OpenVPN 서버에 연결합니다.</p>
+        <ul>
+          <li><strong>VPN Gate (쓰쿠바 대학교 학술 실험 서비스):</strong> <code>vpngate.net</code>에서 공개 자원봉사 서버 목록을 불러옵니다. 연결 시 네트워크 트래픽은 선택한 서버를 통과하며 VPN Gate의 악용 방지 및 로그 정책이 적용됩니다 (<a href="https://www.vpngate.net/en/about_abuse.aspx" target="_blank" rel="noopener">VPN Gate 정책</a>).</li>
+          <li><strong>VPNBook:</strong> <code>vpnbook.com</code>에서 서버 상태, TCP 443 OpenVPN 구성 프로필 및 공개 인증 정보를 동기화합니다. 연결 시 트래픽에는 VPNBook의 개인정보 처리방침이 적용됩니다 (<a href="https://www.vpnbook.com/privacy" target="_blank" rel="noopener">VPNBook 개인정보 처리방침</a>).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">5</span>속도 테스트 및 네트워크 진단</h2>
+        <ul>
+          <li><strong>Cloudflare Speed Test (<code>speed.cloudflare.com</code>):</strong> <em>속도 테스트</em> 탭에서 <em>테스트 시작</em>을 누른 경우에만 Cloudflare 측정 서버와 HTTPS 테스트 데이터를 주고받아 Ping, 다운로드 및 업로드 속도를 측정합니다.</li>
+          <li><strong>IPQuery (<code>api.ipquery.io</code>):</strong> 속도 테스트 화면(VPN 미연결 상태)에서 현재 이용 중인 통신사(ISP)와 공인 IP 주소를 화면에 표시하기 위해 HTTPS 조회를 수행합니다. 이 정보는 개발자 서버로 전송되거나 저장되지 않습니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">6</span>광고 및 Huawei Petal Ads SDK</h2>
+        <p>앱을 무료로 제공하기 위해 VPN Master는 <code>gist.githubusercontent.com</code>에서 읽기 전용 JSON 광고 슬롯 설정을 불러오며, <strong>Huawei Software Technologies Co., Ltd.</strong>에서 제공하는 <strong>Huawei Petal Ads SDK</strong>(<code>com.huawei.hms:ads-prime</code> 및 <code>com.huawei.hms:ads-consent</code>)를 포함합니다.</p>
+        <ul>
+          <li><strong>SDK가 처리할 수 있는 정보:</strong> 광고 제공, 성과 측정 및 부정 클릭 방지를 위해 광고 식별자(OAID 등) 또는 기기 식별자, 기기·앱 정보, 네트워크 정보(IP 주소, WLAN 상태 포함), 기본 센서 데이터 및 광고 상호작용(노출, 클릭, 닫기) 정보가 처리될 수 있습니다. 광고 클릭 시 Huawei AppGallery 또는 HMS Core가 열릴 수 있습니다.</li>
+          <li><strong>Huawei 개인정보 처리방침:</strong> 자세한 내용은 <a href="https://developer.huawei.com/consumer/en/doc/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582/" target="_blank" rel="noopener">Petal Ads SDK 개인정보 보호 성명</a>을 참고해 주세요.</li>
+          <li><strong>앱 내 사용자 제어 및 거부 방법:</strong> 앱 내 <strong>설정 → 개인정보 보호</strong>에서 언제든지 <strong>맞춤 설정</strong>을 변경하여 맞춤형 광고 동의를 철회하거나, <strong>광고 끄기</strong>를 눌러 앱 내 광고 로드를 완전히 비활성화할 수 있습니다. 또한 기기 시스템 설정에서 OAID를 재설정하거나 제한할 수 있습니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">7</span>데이터 보안 및 보유 기간</h2>
+        <p>모든 서버 목록 조회, 설정 요청 및 속도 테스트는 암호화된 HTTPS/TLS 연결을 사용하며, VPN 세션은 OpenVPN 암호화 터널을 통해 보호됩니다. 로컬 설정 데이터는 사용자가 앱 데이터를 삭제하거나 앱을 제거할 때까지 기기에만 보관됩니다. 제3자 서비스(Huawei Petal Ads 또는 선택한 VPN 제공업체)가 처리하는 데이터는 해당 제공업체의 개인정보 처리방침에 따른 보유 기간이 적용됩니다.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">8</span>아동의 개인정보 보호 및 이용자의 권리</h2>
+        <p>VPN Master는 만 13세 미만(또는 거주 국가 법령상 최소 연령 미만) 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+        <p>대한민국 개인정보 보호법(PIPA), GDPR, CCPA 등 관련 법령에 따라 이용자는 처리 내역을 알 권리, 맞춤형 광고 동의를 철회할 권리, 앱 내 광고를 끌 권리, 기기 내 로컬 데이터를 삭제할 권리 및 개발자에게 개인정보 관련 문의를 할 권리를 가집니다.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">9</span>방침 변경 및 문의처</h2>
+        <p>기능 업데이트나 법적 요구사항을 반영하기 위해 본 개인정보 처리방침이 개정될 수 있으며, 변경 시 본 페이지에 최신 버전과 최종 업데이트 일자가 게시됩니다.</p>
+        <p>개인정보 보호와 관련하여 궁금한 점이나 요청 사항이 있으시면 아래 연락처로 문의해 주세요.</p>
+        <ul>
+          <li><strong>개발자:</strong> Thanh Nguyen</li>
+          <li><strong>이메일:</strong> <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></li>
+        </ul>
+      </section>
+    </article>
+
+    <footer>
+      © 2026 Thanh Nguyen · VPN Master (<code>com.tz.monster.vpn.master</code>) · <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const supported = ['vi', 'en', 'ja', 'ko'];
+      const titles = {
+        vi: 'VPN Master — Chính sách quyền riêng tư',
+        en: 'VPN Master — Privacy Policy',
+        ja: 'VPN Master — プライバシーポリシー',
+        ko: 'VPN Master — 개인정보 처리방침'
+      };
+
+      function detectInitialLang() {
+        const params = new URLSearchParams(window.location.search);
+        const q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+        if (supported.includes(q)) return q;
+
+        const hash = (window.location.hash || '').replace('#', '').toLowerCase().slice(0, 2);
+        if (supported.includes(hash)) return hash;
+
+        const nav = ((navigator.languages && navigator.languages[0]) || navigator.language || 'vi').toLowerCase();
+        const code = nav.slice(0, 2);
+        return supported.includes(code) ? code : 'en';
+      }
+
+      function setLanguage(lang, updateUrl) {
+        if (!supported.includes(lang)) lang = 'vi';
+        document.documentElement.lang = lang;
+        document.title = titles[lang] || titles.vi;
+
+        document.querySelectorAll('.lang-section').forEach(function (sec) {
+          sec.classList.toggle('active', sec.id === 'lang-' + lang);
+        });
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          const active = btn.getAttribute('data-lang') === lang;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', String(active));
+        });
+
+        if (updateUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          url.searchParams.set('lang', lang);
+          window.history.replaceState(null, '', url.toString());
+        }
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang'), true);
+        });
+      });
+
+      setLanguage(detectInitialLang(), false);
+    })();
+  </script>
+</body>
+</html>
